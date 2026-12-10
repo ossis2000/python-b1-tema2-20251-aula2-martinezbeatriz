@@ -51,18 +51,34 @@ Exemple:
 
 
 def sum_even_numbers_in_list_while(list_numbers):
-    # Write here your code
-    pass
+    suma = 0
+    i = 0
+    while i < len(list_numbers):
+        if list_numbers[i]%2==0:
+            suma+=list_numbers[i]
+        i+=1
+    return suma
 
 
 def sum_even_numbers_in_list_for(list_numbers):
-    # Write here your code
-    pass
+    suma = 0
+    for i in range(len(list_numbers)):
+        if list_numbers[i]%2==0:
+            suma+=list_numbers[i]
+    return suma
 
 
 def sum_even_numbers_in_list_do_while(list_numbers):
-    # Write here your code
-    pass
+    suma = 0
+    i = 0
+    while True:
+        if list_numbers[i]%2==0:
+            suma+=list_numbers[i]
+        i+=1
+        if i >= len(list_numbers):
+            break
+    return suma
+
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
