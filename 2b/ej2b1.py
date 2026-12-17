@@ -51,8 +51,10 @@ Exemple:
 
 def sum_list_numbers(
     list_numbers):
-    # Write here your code
-    pass
+    suma = 0
+    for i in range(len(list_numbers)):
+        suma +=  list_numbers[i]
+    return suma
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y
