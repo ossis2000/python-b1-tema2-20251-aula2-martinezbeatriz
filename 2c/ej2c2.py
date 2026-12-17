@@ -55,8 +55,14 @@ Exemple:
 
 
 def get_element_from_list(items_list, index) -> str:
-    # Write here your code
-    pass
+    try:
+        # Retorno el elemento index de la lista items_list
+        return items_list[index]
+    
+    except IndexError:
+        return ("The specified index is out of the items_list's range")
+    except Exception as e:
+        return "An unexpected error has occurred: " + str(e)
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
