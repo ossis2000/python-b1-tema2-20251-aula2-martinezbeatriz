@@ -49,8 +49,17 @@ Exemple:
 
 
 def kg_to_lb(kg):
-    # Write here your code
-    pass
+    try:
+        if kg == 0:
+            raise ValueError
+
+        return kg * 2.2046
+
+    except ValueError:
+        return 'ValueError'
+
+    except TypeError:
+        return 'TypeError'
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
