@@ -49,8 +49,12 @@ Exemple:
 
 def triangle_area_calculate(
     base, height):
-    # Write here your code
-    pass
+    if base < 0 or height <0:
+        raise ValueError(
+            f'Los números base: {base} y height: {height} no deben ser negativos'
+        )
+    print('Calculamos el área como (base * altura)/2')
+    return (base * height) / 2
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta
